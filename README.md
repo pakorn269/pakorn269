@@ -34,6 +34,7 @@ I manage enterprise IT infrastructure for 30,000+ users at the Provincial Electr
 
 **AI-Assisted Development**
 
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat&logo=googlegemini&logoColor=white)
 ![Kiro](https://img.shields.io/badge/Kiro-7C3AED?style=flat&logo=amazonaws&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-111827?style=flat&logo=anthropic&logoColor=white)
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white)
