@@ -23,13 +23,19 @@ I manage enterprise IT infrastructure for 30,000+ users at the Provincial Electr
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat&logo=vitest&logoColor=white)
+![Web Audio API](https://img.shields.io/badge/Web%20Audio%20API-0F766E?style=flat&logo=html5&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 ![SignalR](https://img.shields.io/badge/SignalR-512BD4?style=flat&logo=dotnet&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
 **AI-Assisted Development**
 
+![Kiro](https://img.shields.io/badge/Kiro-7C3AED?style=flat&logo=amazonaws&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-111827?style=flat&logo=anthropic&logoColor=white)
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat&logo=github&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white)
@@ -37,6 +43,18 @@ I manage enterprise IT infrastructure for 30,000+ users at the Provincial Electr
 ---
 
 ## 🚀 Featured Projects
+
+### 🕯️ [Night Shift Help Desk](https://github.com/pakorn269/night-shift-help-desk) — *Live at [GitHub Pages](https://pakorn269.github.io/night-shift-help-desk/) · [Kiroween 2026](https://devpost.com/software/night-shift-help-desk)*
+> TypeScript · Vite · Web Audio API · Piskel MCP · Kiro · Vitest · fast-check · GitHub Actions · GitHub Pages
+
+A browser psychological horror game submitted to **Kiroween 2026 (Costume Contest)** disguised as **Halcyon Desk // ITSM v4.2**—an enterprise night-shift console where ordinary workplace software itself is the haunted object. A workstation powers on by itself at `03:00`, yet your audit trail shows you closed the ticket at `03:07`.
+
+* **Diegetic 3-case narrative & 4 persistent endings**: Escalating incidents (`03:00` → `03:14` → `03:21`) with a personalizable Analyst Handle, interactive `Ext. 419` VoIP handset pickup transcript, 6× forensic CCTV zoom inspector, and shareable Shift Report card.
+* **Bespoke Piskel MCP pixel art & procedural Web Audio**: 8 cohesive 16-color Phosphor-Noir animated sprite sheets paired with a zero-asset Web Audio bus mixer (`Master ← {Ambience, SFX, UI}`) with adaptive dread layering.
+* **Accessible & spec-driven engineering**: Built with Kiro specs, steering docs, and agent hooks; zero jump scares, zero color-only clues, Calm Mode (reduced motion), `360px` mobile-first layout, and **35 Vitest + fast-check property tests** deployed via Linux CI (~24 kB gzipped).
+* **Public demo**: [Play Night Shift Help Desk](https://pakorn269.github.io/night-shift-help-desk/) · [Watch the demo](https://youtu.be/iKEAG_p1iWA) · [Devpost submission](https://devpost.com/software/night-shift-help-desk)
+
+---
 
 ### 🛡️ [Reviewline](https://github.com/pakorn269/reviewline-webmcp) — *Live at [GitHub Pages](https://pakorn269.github.io/reviewline-webmcp/)*
 > WebMCP · React · TypeScript · Vite · Playwright · GitHub Actions · GitHub Pages
