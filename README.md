@@ -11,10 +11,18 @@ I manage enterprise IT infrastructure for 30,000+ users at the Provincial Electr
 **Infrastructure & Systems**
 
 ![Active Directory](https://img.shields.io/badge/Active%20Directory-0078D4?style=flat&logo=microsoft&logoColor=white)
-![SCCM](https://img.shields.io/badge/SCCM-0078D4?style=flat&logo=microsoft&logoColor=white)
+![SCCM / MECM](https://img.shields.io/badge/SCCM%20%2F%20MECM-0078D4?style=flat&logo=microsoft&logoColor=white)
 ![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D4?style=flat&logo=windows&logoColor=white)
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat&logo=splunk&logoColor=white)
+![SPL](https://img.shields.io/badge/SPL-65A637?style=flat&logo=splunk&logoColor=white)
+![Dashboard Studio](https://img.shields.io/badge/Dashboard%20Studio-1F2937?style=flat&logo=splunk&logoColor=white)
 ![Zabbix](https://img.shields.io/badge/Zabbix-CC0000?style=flat&logo=zabbix&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+![SSRS](https://img.shields.io/badge/SSRS-CC2927?style=flat&logo=microsoft&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![DAX / Power Query](https://img.shields.io/badge/DAX%20%2F%20Power%20Query-F2C811?style=flat&logo=powerbi&logoColor=black)
+![WSUS](https://img.shields.io/badge/WSUS-0078D4?style=flat&logo=windows&logoColor=white)
+![IIS](https://img.shields.io/badge/IIS-0078D4?style=flat&logo=windows&logoColor=white)
 
 **Development**
 
@@ -23,11 +31,16 @@ I manage enterprise IT infrastructure for 30,000+ users at the Provincial Electr
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat&logo=vitest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
 ![Web Audio API](https://img.shields.io/badge/Web%20Audio%20API-0F766E?style=flat&logo=html5&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=black)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat&logo=cloudflareworkers&logoColor=white)
 ![SignalR](https://img.shields.io/badge/SignalR-512BD4?style=flat&logo=dotnet&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
@@ -35,11 +48,15 @@ I manage enterprise IT infrastructure for 30,000+ users at the Provincial Electr
 **AI-Assisted Development**
 
 ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat&logo=googlegemini&logoColor=white)
-![Kiro](https://img.shields.io/badge/Kiro-7C3AED?style=flat&logo=amazonaws&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=flat&logo=google&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-111827?style=flat&logo=anthropic&logoColor=white)
+![WebMCP](https://img.shields.io/badge/WebMCP-0F766E?style=flat&logo=googlechrome&logoColor=white)
+![Kiro](https://img.shields.io/badge/Kiro-7C3AED?style=flat&logo=amazonaws&logoColor=white)
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat&logo=github&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white)
+![Agent Skills](https://img.shields.io/badge/Agent%20Skills-1E293B?style=flat&logoColor=white)
+![Spec-Driven Dev](https://img.shields.io/badge/Spec--Driven%20Dev-334155?style=flat&logoColor=white)
 
 ---
 
